@@ -14,7 +14,11 @@
   <circle cx="530" cy="50" r="150" fill="url(#halo)"><animate attributeName="r" values="140;175;140" dur="6s" begin="3.5999999999999996s" repeatCount="indefinite"/></circle>
   <rect x="-200" y="-20" width="120" height="270" fill="url(#shine)" transform="skewX(-20)">
     <animate attributeName="x" values="-260;-260;760" keyTimes="0;0.55;1" dur="7s" begin="3.5999999999999996s" repeatCount="indefinite"/></rect>
-  <text x="560" y="92" text-anchor="end" font-size="64" opacity="0.95">🛡️</text>
+  <circle cx="518" cy="78" r="42" fill="#f87171" fill-opacity="0.12" stroke="#f87171" stroke-opacity="0.6" stroke-width="1.5"/>
+  <g transform="translate(495.0 55.0) scale(1.917)" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</g>
   <text x="34" y="52" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="3" fill="#f87171">PROJECT_07</text>
   <text x="34" y="86" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="800" fill="#ffffff">SecureGuard</text>
   <text x="34" y="120" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c8c3ff">Security agent management: sites, schedules, attendance</text><text x="34" y="144" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c8c3ff">and real-time analytics.</text>

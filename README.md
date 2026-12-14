@@ -5,15 +5,13 @@
 <br/>
 
 <a href="https://github.com/fayssal-ab">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=760&height=44&lines=%F0%9F%9A%80+I+turn+ideas+into+fast%2C+secure%2C+installable+web+apps;%E2%9A%A1+Next.js+on+the+front.+Go+%2F+.NET+%2F+Django+on+the+back;%F0%9F%94%90+Security+first%3A+2FA%2C+ledgers%2C+rate+limits%2C+attack+tests;%F0%9F%93%B1+PWAs+that+feel+like+native+apps" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=760&height=44&lines=I+turn+ideas+into+fast%2C+secure%2C+installable+web+apps;Next.js+on+the+front.+Go+%2F+.NET+%2F+Django+on+the+back;Security+first%3A+2FA%2C+ledgers%2C+rate+limits%2C+attack+tests;PWAs+that+feel+like+native+apps" alt="typing"/>
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/📍_Morocco-0f0c29?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🎓_EMSI_Rabat-302b63?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🛠️_ISTA_Taza-4c1d95?style=for-the-badge" />
-<img src="https://komarev.com/ghpvc/?username=fayssal-ab&color=6a11cb&style=for-the-badge&label=👀+VISITORS" />
+<img src="./assets/badges.svg" height="40" alt="Morocco · EMSI Rabat · ISTA / OFPPT Taza"/>
+<img src="https://komarev.com/ghpvc/?username=fayssal-ab&color=6a11cb&style=for-the-badge&label=VISITORS" height="40"/>
 
 <br/><br/>
 
@@ -38,27 +36,27 @@
 
 <table>
 <tr>
-<td align="center" width="150"><b>💬 Languages</b></td>
+<td align="center" width="150"><b>Languages</b></td>
 <td><img src="https://skillicons.dev/icons?i=ts,js,go,py,java,cs,php,bash&perline=8&theme=dark" /></td>
 </tr>
 <tr>
-<td align="center"><b>🎨 Frontend</b></td>
+<td align="center"><b>Frontend</b></td>
 <td><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,threejs,vite&perline=8&theme=dark" /></td>
 </tr>
 <tr>
-<td align="center"><b>⚙️ Backend</b></td>
+<td align="center"><b>Backend</b></td>
 <td><img src="https://skillicons.dev/icons?i=dotnet,django,flask,laravel,nodejs,express&perline=8&theme=dark" /></td>
 </tr>
 <tr>
-<td align="center"><b>🗄️ Data</b></td>
+<td align="center"><b>Data</b></td>
 <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,kafka&perline=8&theme=dark" /></td>
 </tr>
 <tr>
-<td align="center"><b>🚢 DevOps</b></td>
+<td align="center"><b>DevOps</b></td>
 <td><img src="https://skillicons.dev/icons?i=docker,nginx,linux,githubactions,git,cloudflare,vercel&perline=8&theme=dark" /></td>
 </tr>
 <tr>
-<td align="center"><b>✏️ Design</b></td>
+<td align="center"><b>Design</b></td>
 <td><img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr&perline=8&theme=dark" /></td>
 </tr>
 </table>
@@ -100,7 +98,7 @@
 
 <br/>
 
-<sub>💡 Got a project, an internship or a crazy idea? My inbox is open. ✦ Made with too much coffee in Morocco 🇲🇦</sub>
+<sub>Got a project, an internship or a crazy idea? My inbox is open. · Made with too much coffee in Morocco.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,55:302b63,100:0f0c29&height=130&section=footer" width="100%"/>
 

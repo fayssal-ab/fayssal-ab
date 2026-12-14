@@ -14,7 +14,11 @@
   <circle cx="530" cy="50" r="150" fill="url(#halo)"><animate attributeName="r" values="140;175;140" dur="6s" begin="1.2s" repeatCount="indefinite"/></circle>
   <rect x="-200" y="-20" width="120" height="270" fill="url(#shine)" transform="skewX(-20)">
     <animate attributeName="x" values="-260;-260;760" keyTimes="0;0.55;1" dur="7s" begin="1.2s" repeatCount="indefinite"/></rect>
-  <text x="560" y="92" text-anchor="end" font-size="64" opacity="0.95">📚</text>
+  <circle cx="518" cy="78" r="42" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="1.5"/>
+  <g transform="translate(495.0 55.0) scale(1.917)" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</g>
   <text x="34" y="52" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="3" fill="#a78bfa">PROJECT_03</text>
   <text x="34" y="86" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="800" fill="#ffffff">GROUP22 Study Hub</text>
   <text x="34" y="120" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c8c3ff">Revision hub for EMSI 4IIR: Linux RHEL 9, data analysis,</text><text x="34" y="144" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c8c3ff">Oracle 19c and graph algorithms with tested solvers.</text>

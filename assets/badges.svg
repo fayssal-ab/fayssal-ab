@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="562" height="44" viewBox="0 0 562 44"><rect x="2" y="2" width="131" height="40" rx="20" fill="#0f0c29" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.5"/><g transform="translate(17.0 13.0) scale(0.750)" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</g><text x="44" y="27.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#ffffff">MOROCCO</text><rect x="147.2" y="2" width="160" height="40" rx="20" fill="#0f0c29" stroke="#a78bfa" stroke-opacity="0.7" stroke-width="1.5"/><g transform="translate(162.2 13.0) scale(0.750)" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+  <path d="M22 10v6" />
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+</g><text x="189.2" y="27.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#ffffff">EMSI RABAT</text><rect x="321.2" y="2" width="227" height="40" rx="20" fill="#0f0c29" stroke="#f472b6" stroke-opacity="0.7" stroke-width="1.5"/><g transform="translate(336.2 13.0) scale(0.750)" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+</g><text x="363.2" y="27.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#ffffff">ISTA / OFPPT TAZA</text></svg>
