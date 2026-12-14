@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96">
+<defs>
+  <linearGradient id="l" gradientUnits="userSpaceOnUse" x1="-6.5" x2="313.5"><stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="886.5" x2="1206.5"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient>
+  <linearGradient id="t" x1="0" x2="1">
+    <stop offset="0" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#a78bfa;#f472b6;#22d3ee" dur="6s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#f472b6"><animate attributeName="stop-color" values="#f472b6;#22d3ee;#a78bfa;#f472b6" dur="6s" repeatCount="indefinite"/></stop>
+  </linearGradient>
+  <filter id="g" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<line x1="-6.5" y1="50" x2="299.5" y2="50" stroke="url(#l)" stroke-width="2"><animate attributeName="x1" values="283.5;-6.5;-6.5" keyTimes="0;0.4;1" dur="4s" repeatCount="indefinite"/></line>
+<line x1="900.5" y1="50" x2="1206.5" y2="50" stroke="url(#r)" stroke-width="2"><animate attributeName="x2" values="916.5;1206.5;1206.5" keyTimes="0;0.4;1" dur="4s" repeatCount="indefinite"/></line>
+<circle cx="313.5" cy="50" r="4" fill="#a78bfa"><animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="886.5" cy="50" r="4" fill="#f472b6"><animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/></circle>
+<text x="600" y="60" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="5" fill="url(#t)" filter="url(#g)">🤝  LET'S BUILD SOMETHING</text>
+</svg>
