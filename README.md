@@ -71,8 +71,8 @@
 
 <img src="./assets/h-stats.svg" width="100%" alt="GitHub stats"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fayssal-ab&theme=radical" alt="GitHub stats"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fayssal-ab&theme=radical" alt="Top languages by repository"/>
+<img width="49%" src="https://raw.githubusercontent.com/fayssal-ab/fayssal-ab/output/stats.svg" alt="GitHub stats"/>
+<img width="49%" src="https://raw.githubusercontent.com/fayssal-ab/fayssal-ab/output/languages.svg" alt="Main language by project"/>
 
 <img width="72%" src="https://streak-stats.demolab.com/?user=fayssal-ab&hide_border=true&background=1c0b15&ring=ff5a4a&fire=5fdcff&currStreakLabel=ff5a4a&sideLabels=fff8f2&currStreakNum=ffffff&sideNums=ffffff&dates=c8a3b0&stroke=43182b" />
 
