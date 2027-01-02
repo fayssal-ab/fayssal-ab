@@ -2,11 +2,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="YUKINE · Fayssal Abaibat · Future Information Systems Engineer · Full Stack Developer"/>
 
-<br/><br/>
-
-<a href="https://yukinee.me"><img src="./assets/avatar.gif" width="320" alt="YUKINE animated pixel avatar"/></a>
-
-<br/><br/>
+<br/>
 
 <a href="https://github.com/fayssal-ab">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=800&color=FF5A4A&center=true&vCenter=true&width=760&height=44&lines=I+turn+ideas+into+fast%2C+secure%2C+installable+web+apps;Next.js+on+the+front.+Go+%2F+.NET+%2F+Django+on+the+back;Security+first%3A+2FA%2C+ledgers%2C+rate+limits%2C+attack+tests;PWAs+that+feel+like+native+apps" alt="typing"/>
