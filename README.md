@@ -30,43 +30,6 @@
 <a href="https://github.com/fayssal-ab/security-app-LARAVEL-VITE"><img src="./assets/cards/secureguard.svg" width="49%" alt="SecureGuard"/></a>
 <a href="https://github.com/fayssal-ab/yukine-portfolio"><img src="./assets/cards/portfolio.svg" width="49%" alt="YUKINE Portfolio"/></a>
 
-<!-- more:start -->
-<br/>
-
-<img src="./assets/h-more.svg" width="100%" alt="More projects"/>
-
-<a href="https://github.com/fayssal-ab/ono-degen-tunnel"><img src="./assets/cards/ono-degen-tunnel.svg" width="49%" alt="ONO Degen Tunnel"/></a>
-<a href="https://github.com/fayssal-ab/JBALLIN-Rewards"><img src="./assets/cards/jballin-rewards.svg" width="49%" alt="JBALLIN Rewards"/></a>
-<a href="https://github.com/fayssal-ab/ravoneversleeps"><img src="./assets/cards/ravoneversleeps.svg" width="49%" alt="Ravo Rewards"/></a>
-<a href="https://github.com/fayssal-ab/RAVOO"><img src="./assets/cards/ravoo.svg" width="49%" alt="RAVOO (archive)"/></a>
-<a href="https://github.com/fayssal-ab/PFA"><img src="./assets/cards/pfa.svg" width="49%" alt="PFA Complaints Desk"/></a>
-<a href="https://github.com/fayssal-ab/university_app_web"><img src="./assets/cards/university_app_web.svg" width="49%" alt="EMSI Academic Platform"/></a>
-<a href="https://github.com/fayssal-ab/PROJET-FIN-FORMATION-ISTA"><img src="./assets/cards/projet-fin-formation-ista.svg" width="49%" alt="ISTA Final Project"/></a>
-<a href="https://github.com/fayssal-ab/LIBRARY-OFFPT-TAZA"><img src="./assets/cards/library-offpt-taza.svg" width="49%" alt="OFPPT Taza Library"/></a>
-<a href="https://github.com/fayssal-ab/AZAR-RIF-CARS-APP-WEB"><img src="./assets/cards/azar-rif-cars-app-web.svg" width="49%" alt="Azar Rif Cars"/></a>
-<img src="./assets/cards/badge-tracking-app.svg" width="49%" alt="Badge Tracking"/>
-<img src="./assets/cards/my-portfolio.svg" width="49%" alt="Portfolio v1"/>
-<a href="https://github.com/fayssal-ab/Mega-Facture"><img src="./assets/cards/mega-facture.svg" width="49%" alt="Mega Facture"/></a>
-<a href="https://github.com/fayssal-ab/book-website-next-js"><img src="./assets/cards/book-website-next-js.svg" width="49%" alt="Book Reader"/></a>
-<a href="https://github.com/fayssal-ab/FaceRating-Pro"><img src="./assets/cards/facerating-pro.svg" width="49%" alt="FaceRating Pro"/></a>
-<a href="https://github.com/fayssal-ab/BASEBALL9"><img src="./assets/cards/baseball9.svg" width="49%" alt="BASEBALL9"/></a>
-<a href="https://github.com/fayssal-ab/chat-app-with-notifications"><img src="./assets/cards/chat-app-with-notifications.svg" width="49%" alt="Chat App"/></a>
-
-<br/>
-
-<img src="./assets/h-private.svg" width="100%" alt="Private projects"/>
-
-<img src="./assets/cards/pv-supervision.svg" width="49%" alt="PV ThermoSupervision (private)"/>
-<img src="./assets/cards/dentagest.svg" width="49%" alt="DentaGest (private)"/>
-<img src="./assets/cards/ma-liste-films.svg" width="49%" alt="Ma Liste de Films (private)"/>
-<img src="./assets/cards/yuki-discord-bot.svg" width="49%" alt="Yuki Discord Bot (private)"/>
-<img src="./assets/cards/duel-gamebot.svg" width="49%" alt="Duel Game Bots (private)"/>
-<img src="./assets/cards/tv-control.svg" width="49%" alt="TV Control (private)"/>
-<img src="./assets/cards/dotnet-4iir.svg" width="49%" alt=".NET 4IIR Labs (private)"/>
-<img src="./assets/cards/dotnet-tps.svg" width="49%" alt="C# Labs (private)"/>
-<img src="./assets/cards/java-tps.svg" width="49%" alt="Java Banking Labs (private)"/>
-<!-- more:end -->
-
 <br/><br/>
 
 <img src="./assets/h-stack.svg" width="100%" alt="Tech arsenal"/>
